@@ -1,0 +1,76 @@
+/* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to bottom, #1E3C72, #2A5298); /* dark blue gradient */
+    color: #FFFFFF;
+    margin: 0;
+    padding: 0;
+    transition: all 0.3s ease;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #4facfe, #00f2fe); /* bright blue gradient */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+}
+
+header h1 {
+    font-family: 'Roboto Slab', serif;
+    font-size: 3.5em;
+    margin-bottom: 10px;
+    color: #FFFFFF;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+
+header p {
+    font-size: 1.3em;
+    color: #e0f7ff;
+}
+
+/* Main Content */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.tip {
+    background: rgba(0, 0, 0, 0.6); /* black shade for tip container */
+    padding: 25px;
+    margin-bottom: 25px;
+    border-left: 6px solid #00f2fe; /* bright blue accent */
+    border-radius: 12px;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.tip:hover {
+    transform: translateY(-5px);
+    background: rgba(0, 242, 254, 0.2); /* subtle highlight on hover */
+}
+
+.tip h2 {
+    font-family: 'Roboto Slab', serif;
+    color: #00f2fe;
+    margin-bottom: 12px;
+}
+
+.tip ul {
+    padding-left: 20px;
+}
+
+.tip li {
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: rgba(0,0,0,0.8);
+    color: #CCC;
+    font-size: 0.95em;
+    letter-spacing: 1px;
+}
